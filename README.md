@@ -103,4 +103,5 @@ AI-Recommendation-System/
 👩‍💻 Author
 
 Developed by Vyshnavi
+
 Project completed as part of AI learning and practice.
